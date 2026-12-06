@@ -1,11 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230284c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='18.5' cy='17.5' r='3.5'/><circle cx='5.5' cy='17.5' r='3.5'/><circle cx='15' cy='5' r='1'/><path d='M12 17.5V14l-3-3 4-3 2 3h2'/></svg>" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ELECTREAM CRM — Демо для проката электровелосипедов</title>
-    <meta name="description" content="Интерактивное демо CRM для проката и сервиса курьерских электровелосипедов: аренда, выкуп, контроль просрочек, учёт АКБ по серийникам, печать актов, СТО и касса. Вход в 1 клик без регистрации." />
+    <title>ELECTREAM CRM — Интерактивное демо (без регистрации)</title>
+    <meta name="description" content="Учёт аренды и выкупа электровелосипедов, контроль просрочек, серийный учёт АКБ, печать актов, СТО и касса. Вход в 1 клик с ПК или телефона." />
     <meta name="theme-color" content="#059669" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ru_RU" />
@@ -13,14 +12,17 @@
     <meta property="og:url" content="https://electream-crm-demo.vercel.app/" />
     <meta property="og:title" content="ELECTREAM CRM — Интерактивное демо (без регистрации)" />
     <meta property="og:description" content="Учёт аренды и выкупа электровелосипедов, контроль просрочек, серийный учёт АКБ, печать актов, СТО и касса. Откройте в 1 клик с ПК или телефона." />
-    <meta property="og:image" content="https://electream-crm-demo.vercel.app/og-preview.png" />
+    <meta property="og:image" content="https://electream-crm-demo.vercel.app/og-preview.png?v=2" />
+    <meta property="og:image:secure_url" content="https://electream-crm-demo.vercel.app/og-preview.png?v=2" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Интерфейс ELECTREAM CRM для проката курьерских электровелосипедов" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ELECTREAM CRM — Интерактивное демо (без регистрации)" />
     <meta name="twitter:description" content="Учёт аренды и выкупа электровелосипедов, просрочек, АКБ, СТО и кассы. Вход в 1 клик." />
-    <meta name="twitter:image" content="https://electream-crm-demo.vercel.app/og-preview.png" />
+    <meta name="twitter:image" content="https://electream-crm-demo.vercel.app/og-preview.png?v=2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" href="/fonts/Rubik-Regular.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +30,7 @@
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-sky-500 selection:text-white">
     <div id="root"></div>
+    <noscript>ELECTREAM CRM — интерактивное демо системы учёта аренды, выкупа и сервиса курьерских электровелосипедов.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
